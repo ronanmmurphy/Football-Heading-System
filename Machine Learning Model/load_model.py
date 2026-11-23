@@ -8,6 +8,8 @@ from tensorflow.keras.models import load_model
 from keras.preprocessing import sequence
 import tensorflow as tf
 
+import utils.transport
+import utils.session
 #gets the path of this file
 path = os.path.abspath(__file__+"/..")
 print(path)
